@@ -72,27 +72,27 @@ npm run web
 
 ### Screenshot 1
 
-![Screenshot 2025-09-26 115255.png](assets/images/Screenshot 2025-09-26 115255.png)
+![Screenshot_2025-09-26_115255.png](assets/images/Screenshot_2025-09-26_115255.png)
 
 ### Screenshot 2
 
-![Screenshot 2025-09-26 115308.png](assets/images/Screenshot 2025-09-26 115308.png)
+![Screenshot_2025-09-26_115308.png](assets/images/Screenshot_2025-09-26_115308.png)
 
 ### Screenshot 3
 
-![Screenshot 2025-09-26 115319.png](assets/images/Screenshot 2025-09-26 115319.png)
+![Screenshot_2025-09-26_115319.png](assets/images/Screenshot_2025-09-26_115319.png)
 
 ### Screenshot 4
 
-![Screenshot 2025-09-26 115329.png](assets/images/Screenshot 2025-09-26 115329.png)
+![Screenshot_2025-09-26_115329.png](assets/images/Screenshot_2025-09-26_115329.png)
 
 ### Screenshot 5
 
-![Screenshot 2025-09-26 115347.png](assets/images/Screenshot 2025-09-26 115347.png)
+![Screenshot_2025-09-26_115347.png](assets/images/Screenshot_2025-09-26_115347.png)
 
 ### Screenshot 6
 
-![Screenshot 2025-09-26 115400.png](assets/images/Screenshot 2025-09-26 115400.png)
+![Screenshot_2025-09-26_115400.png](assets/images/Screenshot_2025-09-26_115400.png)
 
 ## Dependencies
 
